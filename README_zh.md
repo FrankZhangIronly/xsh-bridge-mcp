@@ -2,7 +2,7 @@
 
 **把 Windows 虚拟机里"人已登录"的 Xshell 会话包装成 MCP 工具 —— 让 AI agent 能在远端服务器上执行命令、读取终端输出，而无需新建任何连接。**
 
-English: [README.md](README.md)
+[![English · Read in English](https://img.shields.io/badge/English-Read%20in%20English-555555?style=for-the-badge)](README.md)
 
 在强管控环境里（堡垒机、零信任客户端、4A 门户），自动化 agent 往往无法自己建立 SSH 会话：通往目标机的唯一通道，是**人已经通过 GUI 终端（这里是 Xshell 7，跑在 Windows VM 上）登录好**的那个交互会话。本项目桥接的正是这条通道：
 
