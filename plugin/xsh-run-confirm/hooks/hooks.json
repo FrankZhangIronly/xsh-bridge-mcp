@@ -1,0 +1,20 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__xsh__run",
+        "hooks": [
+          {
+            "type": "process",
+            "command": "node",
+            "args": [
+              "${ZCODE_PLUGIN_ROOT}/hooks/confirm-run.mjs"
+            ],
+            "timeoutMs": 10000,
+            "statusMessage": "等待确认要执行的指令"
+          }
+        ]
+      }
+    ]
+  }
+}

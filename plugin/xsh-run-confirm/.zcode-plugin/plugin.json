@@ -1,0 +1,9 @@
+{
+  "name": "xsh-run-confirm",
+  "version": "0.1.0",
+  "description": "在任何权限模式下，调用 mcp__xsh__run 之前强制弹出确认框并展示将要执行的指令",
+  "author": {
+    "name": "frank"
+  },
+  "hooks": "./hooks/hooks.json"
+}

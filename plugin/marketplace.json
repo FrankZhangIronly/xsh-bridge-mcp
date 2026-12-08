@@ -1,0 +1,19 @@
+{
+  "name": "dev-vmware-win10",
+  "plugins": [
+    {
+      "name": "xsh-run-confirm",
+      "source": "./xsh-run-confirm",
+      "version": "0.1.0",
+      "description": "在任何权限模式下，调用 mcp__xsh__run 之前强制弹出确认框并展示将要执行的指令",
+      "displayName": "XSH Run Confirm Gate",
+      "displayName_i18n": {
+        "zh-CN": "XSH Run 确认门"
+      },
+      "description_i18n": {
+        "zh-CN": "调用 mcp__xsh__run 前强制弹出确认框并展示将要执行的指令，不受权限模式（含 full access）影响"
+      },
+      "category": "utilities"
+    }
+  ]
+}
