@@ -1,10 +1,12 @@
 # xsh-bridge-mcp
 
-[![简体中文 · 阅读中文文档](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E9%98%85%E8%AF%BB%E4%B8%AD%E6%96%87%E6%96%87%E6%A1%A3-1f6feb?style=for-the-badge)](README_zh.md)
+<p align="center">
+  <a href="README.md"><b>English</b></a> · <a href="README.zh-CN.md">简体中文</a>
+</p>
 
 **Drive a logged-in Xshell session on a Windows VM as MCP tools — so an AI agent can run commands on a remote server and read the terminal output, without opening any new connection.**
 
-In locked-down environments (bastion hosts, zero-trust clients, 4A-style portals), an automation agent often cannot open its own SSH sessions: the only path to the target is an interactive terminal session that a **human already logged in** through a GUI terminal emulator (here: [Xshell](https://www.xshell.com/) 7 on a Windows VM). This project bridges exactly that gap:
+In locked-down environments (bastion hosts, zero-trust clients), an automation agent often cannot open its own SSH sessions: the only path to the target is an interactive terminal session that a **human already logged in** through a GUI terminal emulator (here: [Xshell](https://www.xshell.com/) 7 on a Windows VM). This project bridges exactly that gap:
 
 - **writes** go in as keyboard/mouse injection into the Xshell window (SendInput / UI Automation),
 - **reads** come back through Xshell's own "Send to text editor" buffer export, normalized to a UTF-8 spool file by a tiny collector exe — the clipboard is never used for reading.

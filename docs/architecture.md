@@ -1,6 +1,6 @@
 # Architecture & design notes
 
-This document explains *why* the pieces look the way they do. For setup and usage see [README.md](../README.md) (English) / [README_zh.md](../README_zh.md) (中文).
+This document explains *why* the pieces look the way they do. For setup and usage see [README.md](../README.md) (English) / [README.zh-CN.md](../README.zh-CN.md) (中文).
 
 ## 1. Problem & constraints
 
