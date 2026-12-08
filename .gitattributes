@@ -1,0 +1,15 @@
+* text=auto
+
+# Windows scripts must keep CRLF to stay byte-identical to what PowerShell
+# and the Xshell/schtasks tooling expect.
+*.ps1 text eol=crlf
+*.vbs text eol=crlf
+
+# Shell scripts must stay LF.
+*.sh text eol=lf
+
+*.ts text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.md text eol=lf
+*.json text eol=lf
