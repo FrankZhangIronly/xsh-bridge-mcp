@@ -82,7 +82,7 @@ The bridge can type anything into a live session, so the MCP server treats every
 4. **Session liveness gate.** Before writing, the server checks the Xshell window title still contains a `user@host:` segment. If the session logged out, the terminal is sitting on a *local* prompt where any keystroke would be executed locally — so writes are refused and you are asked to reconnect manually.
 5. **No auto-login, no auto-reconnect.** The tool never types credentials and never re-establishes sessions; a human does that in the Xshell window.
 6. **Idle keep-alive (opt-out by tuning).** If the target shell has `TMOUT` (auto-logout when idle), a one-shot random timer (default 110–130 s) sends a single `top` keystroke when the terminal has been idle — and only when it is parked on a clean prompt.
-7. **Optional confirmation gate.** `plugin/xsh-run-confirm` is a PreToolUse hook that forces an approval dialog showing the exact command before every `run`, regardless of the client's permission mode. Fail-closed: if the hook cannot parse its input, it still asks.
+7. **Optional confirmation gate.** `plugin/xsh-run-confirm` is a plugin designed for **DeepSeek Harness (DSH)**: a PreToolUse hook that forces an approval dialog showing the exact command before every `run`, regardless of the client's permission mode. Fail-closed: if the hook cannot parse its input, it still asks.
 
 ## Requirements
 
@@ -140,7 +140,7 @@ Example for an agent host that reaches the VM over SSH:
 
 ### 5. Optional: confirmation gate
 
-Install `plugin/xsh-run-confirm` through your client's plugin/marketplace mechanism to force an approval dialog before every `run`.
+`plugin/xsh-run-confirm` is designed for **DeepSeek Harness (DSH)**. Install it through DSH's plugin/marketplace mechanism to force an approval dialog before every `run`.
 
 ## Environment variables
 

@@ -82,7 +82,7 @@ docs/
 4. **会话存活门。** 每次写之前检查 Xshell 窗口标题里还有没有 `user@host:` 段。会话已登出时终端停在**本地**提示符，任何按键都会被本地执行 —— 所以此时拒绝写入，提示人工重连。
 5. **不自动登录、不自动重连。** 工具绝不输密码、绝不重建会话；重连永远由人在 Xshell 窗口里完成。
 6. **空闲保活（可调参退出）。** 目标 shell 若设了 `TMOUT`（空闲自动登出），一次调用结束后会起一个随机 110~130s 的一次性定时器，且仅在终端停在干净提示符时补发一条 `top`。
-7. **可选确认门。** `plugin/xsh-run-confirm` 是 PreToolUse 钩子：每次 `run` 前强制弹审批框并展示将执行的完整指令，不受客户端权限模式影响；解析失败也照问（fail closed）。
+7. **可选确认门。** `plugin/xsh-run-confirm` 是为 **DeepSeek Harness（DSH）** 设计的插件：PreToolUse 钩子，每次 `run` 前强制弹审批框并展示将执行的完整指令，不受客户端权限模式影响；解析失败也照问（fail closed）。
 
 ## 运行要求
 
@@ -140,7 +140,7 @@ agent 宿主经 SSH 够到 VM 的例子：
 
 ### 5. 可选：确认门
 
-通过客户端的插件/市场机制安装 `plugin/xsh-run-confirm`，每次 `run` 前强制弹确认框。
+该插件为 **DeepSeek Harness（DSH）** 设计；通过 DSH 的插件/市场机制安装 `plugin/xsh-run-confirm`，每次 `run` 前强制弹确认框。
 
 ## 环境变量
 
