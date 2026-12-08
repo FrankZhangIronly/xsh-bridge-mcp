@@ -1,0 +1,11 @@
+# logs and transient artifacts
+*.log
+*.tmp
+
+# Node
+node_modules/
+
+# OS noise
+Thumbs.db
+Desktop.ini
+.DS_Store
